@@ -785,6 +785,7 @@
 
 ## TypeScript 
 
+- [alchemyyy/WebGPU-Player](https://github.com/alchemyyy/WebGPU-Player) - A WebGPU-based video and audio player
 - [Viren070/AIOStreams](https://github.com/Viren070/AIOStreams) - AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.
 - [DanFessler/trellis](https://github.com/DanFessler/trellis) - Fractal layouts for web apps: nest panels to any depth, zoom to the part you need, and keep every view alive.
 - [joshwcomeau/button-sounds](https://github.com/joshwcomeau/button-sounds) - 
