@@ -1558,6 +1558,7 @@
 
 ## others 
 
+- [alchemyyy/WebGPU-Player](https://github.com/alchemyyy/WebGPU-Player) - A WebGPU-based video and audio player
 - [LaPreprint/typst](https://github.com/LaPreprint/typst) - Easily create beautiful preprints in Typst
 - [polylux-typ/polylux](https://github.com/polylux-typ/polylux) - A package for creating slides in Typst
 - [public-transport/transitous](https://github.com/public-transport/transitous) - Free and open public transport routing.
